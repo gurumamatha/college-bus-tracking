@@ -1,16 +1,53 @@
-# React + Vite
+College Bus Tracking System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Project Overview
 
-Currently, two official plugins are available:
+The College Bus Tracking System is a web-based application developed to manage and track college transportation efficiently.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Technologies Used
 
-## React Compiler
+- Frontend: React.js
+- Backend: Node.js
+- Database: MySQL
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Features
 
-## Expanding the ESLint configuration
+- Student Registration and Login
+- Student Dashboard
+- Admin Dashboard
+- Driver GPS Tracking
+- Bus Tracking Management
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Project Structure
+
+- "frontend/" – React.js application
+- "backend/" – Node.js server
+- MySQL – Database management
+
+Installation and Setup
+
+1. Clone the repository
+
+git clone https://github.com/gurumamatha/college-bus-tracking.git
+
+2. Install frontend dependencies
+
+cd frontend
+npm install
+
+3. Install backend dependencies
+
+cd ../backend
+npm install
+
+4. Configure MySQL
+
+Create your MySQL database and configure the database credentials in your local environment file.
+
+5. Run the application
+
+Start the backend and frontend using their respective npm scripts.
+
+Author
+
+Gurumamatha
